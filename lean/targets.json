@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-163549-4054-ZariskiDenseNoFiniteQuotients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bb06c6f0ddac6294689aa7eca1027050c944da32279d88b5eb7e4d76ba6ddb1d",
+      "source": {
+        "revision": "4fdf0b844960a6883e01026c1cf3a8ab65c78c44",
+        "path": "README.md",
+        "sha256": "9f5a45320dcab8ba567f8d6c5da112c7ce22c6072f2fafb43cdfe1f368fbb314",
+        "authors": [
+          "J. McKay",
+          "J.-P. Serre"
+        ],
+        "locator": "ConjectureBench, kourovka-main-15-057, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "J. McKay and J.-P. Serre posed Problem 15.57 in the Kourovka Notebook. Serre identifies Problem 19.78 as a special case. Bespoke Labs supplies the catalog entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose $H$ is a Zariski dense subgroup of $\\mathrm{SL}_2(\\mathbb Q)$ and has no nontrivial finite quotients. Must $H=\\mathrm{SL}_2(\\mathbb Q)$?",
+          "title": "Zariski dense subgroups of the rational special linear group of degree two without finite quotients",
+          "value": "Can finite quotients distinguish every proper Zariski dense subgroup from the full group, even when the subgroup is infinitely generated?"
+        },
+        "zh": {
+          "statement": "设 $H$ 是 $\\mathrm{SL}_2(\\mathbb Q)$ 的 Zariski 稠密子群，并且没有非平凡有限商。是否必有 $H=\\mathrm{SL}_2(\\mathbb Q)$？",
+          "title": "有理数域上二阶特殊线性群中没有非平凡有限商的 Zariski 稠密子群",
+          "value": "对每个 Zariski 稠密真子群，即使它不是有限生成的，能否也找到非平凡有限商？"
+        }
+      }
+    }
+  }
 }
