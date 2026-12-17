@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "bb06c6f0ddac6294689aa7eca1027050c944da32279d88b5eb7e4d76ba6ddb1d",
-      "source": {
-        "revision": "4fdf0b844960a6883e01026c1cf3a8ab65c78c44",
-        "path": "README.md",
-        "sha256": "9f5a45320dcab8ba567f8d6c5da112c7ce22c6072f2fafb43cdfe1f368fbb314",
-        "authors": [
-          "J. McKay",
-          "J.-P. Serre"
-        ],
-        "locator": "ConjectureBench, kourovka-main-15-057, statement.text, lines 1 and 2 before the signature",
-        "prior_credit": "J. McKay and J.-P. Serre posed Problem 15.57 in the Kourovka Notebook. Serre identifies Problem 19.78 as a special case. Bespoke Labs supplies the catalog entry."
-      },
       "reading": {
         "en": {
           "statement": "Suppose $H$ is a Zariski dense subgroup of $\\mathrm{SL}_2(\\mathbb Q)$ and has no nontrivial finite quotients. Must $H=\\mathrm{SL}_2(\\mathbb Q)$?",
@@ -36,7 +23,44 @@
           "title": "有理数域上二阶特殊线性群中没有非平凡有限商的 Zariski 稠密子群",
           "value": "对每个 Zariski 稠密真子群，即使它不是有限生成的，能否也找到非平凡有限商？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The trivial subgroup has no nontrivial finite image but fails density. Polynomial vanishing is compared only on the determinant-one locus. Allowing coefficients in a larger field gives the same test on rational points by expanding the finitely many coefficients in a rational basis of their span.",
+        "correspondence": {
+          "conclusion": "The subgroup equals the top subgroup in the ambient special linear group.",
+          "correspondence": "The polynomial implication tests density of H in the rational point set. The homomorphism condition uses H as its domain. Both conditions refer to the same subgroup.",
+          "definitions": "Variable indices are pairs of row and column indices. A separating polynomial would vanish on H without vanishing on the full group. Any nontrivial finite image is a nontrivial finite quotient and conversely.",
+          "hypotheses": "The ambient group consists of rational two by two matrices of determinant one. Any polynomial in the four matrix entries with rational coefficients that vanishes on $H$ must vanish on the whole ambient group. Every homomorphism from $H$ to a finite group has trivial image.",
+          "reviewer": "site-review-njHWOmUtXvkAz9wCCVXSL0Lp8e-09Jg6OwrvoDqTdpQ",
+          "scope": "All finite target groups can be realized in Type. H may be infinitely generated.",
+          "source_statement": "Suppose that H is a subgroup of SL2 (Q) that is dense in the Zariski topology\nand has no nontrivial finite quotients. Is then H = SL2 (Q)?"
+        },
+        "dependencies": "Mathlib Matrix.SpecialLinearGroup, MvPolynomial.eval, Subgroup, MonoidHom and Finite.",
+        "domains": "Subgroups of the group of rational points of SL2. No finite generation or topological closedness is assumed.",
+        "evidence": {
+          "audit_sha256": "26b012d1900c8992a8b53d3b0caa535a9190d3dc41d2d6db40b364809ff29afb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "746a66bc4997894aca4e6e8b2cf10f281e2d05260609f74ab662001193e9deb5"
+        },
+        "nonvacuity": "The full group is dense in itself. Its elementary unipotent subgroups are copies of the divisible additive group of rationals, so have trivial image in any finite group. They generate the full group by elementary row operations.",
+        "preparer": "site-publication-4fdf0b844960a6883e01026c1cf3a8ab65c78c44",
+        "reviewer": "site-review-njHWOmUtXvkAz9wCCVXSL0Lp8e-09Jg6OwrvoDqTdpQ",
+        "source_sha256": "9f5a45320dcab8ba567f8d6c5da112c7ce22c6072f2fafb43cdfe1f368fbb314",
+        "target_digest": "bb06c6f0ddac6294689aa7eca1027050c944da32279d88b5eb7e4d76ba6ddb1d"
+      },
+      "source": {
+        "authors": [
+          "J. McKay",
+          "J.-P. Serre"
+        ],
+        "locator": "ConjectureBench, kourovka-main-15-057, statement.text, lines 1 and 2 before the signature",
+        "path": "README.md",
+        "prior_credit": "J. McKay and J.-P. Serre posed Problem 15.57 in the Kourovka Notebook. Serre identifies Problem 19.78 as a special case. Bespoke Labs supplies the catalog entry.",
+        "revision": "4fdf0b844960a6883e01026c1cf3a8ab65c78c44",
+        "sha256": "9f5a45320dcab8ba567f8d6c5da112c7ce22c6072f2fafb43cdfe1f368fbb314"
+      },
+      "state": "ready",
+      "target_digest": "bb06c6f0ddac6294689aa7eca1027050c944da32279d88b5eb7e4d76ba6ddb1d"
     }
   }
 }
