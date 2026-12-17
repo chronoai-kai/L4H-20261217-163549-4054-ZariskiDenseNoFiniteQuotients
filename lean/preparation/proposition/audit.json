@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The trivial subgroup is allowed at this stage but fails density by an off diagonal coordinate.",
+      "clause": "group",
+      "conclusion": "The same subgroup is passed to both predicates and the equality test.",
+      "definitions": "Fin two indexes rows and columns and the special linear group imposes determinant one.",
+      "dependencies": "Mathlib supplies the determinant one matrix group and its subgroup lattice.",
+      "hypotheses": "There is no finite generation, simplicity or normality condition on the subgroup.",
+      "nonvacuity": "The ambient group itself is a valid choice of subgroup.",
+      "quantifiers": "The quantifier covers every subgroup of the rational special linear group in dimension two.",
+      "scope_and_credit": "The carrier and base field agree with the first line of Problem 15.57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The determinant minus one polynomial vanishes on both sides automatically.",
+      "clause": "density",
+      "conclusion": "It must then vanish on every rational determinant one matrix, expressing relative Zariski density.",
+      "definitions": "Evaluation uses the row and column pair to read each matrix coordinate.",
+      "dependencies": "The multivariate evaluation map implements substitution. Coefficients over an extension can be expanded in a basis of their finite rational span on rational points.",
+      "hypotheses": "A polynomial must vanish on every subgroup element before the implication applies.",
+      "nonvacuity": "The whole group satisfies this implication for every polynomial.",
+      "quantifiers": "All rational polynomials in four independent entry variables are tested.",
+      "scope_and_credit": "This uses polynomial zero sets and does not impose analytic density.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The map into the trivial group always meets the predicate.",
+      "clause": "finite",
+      "conclusion": "All images being trivial rules out each nontrivial finite quotient by applying it to the quotient projection.",
+      "definitions": "A map with nontrivial image gives a nontrivial finite quotient by its kernel.",
+      "dependencies": "The first isomorphism theorem accounts for maps that need not be surjective. A finite image admits a small finite model.",
+      "hypotheses": "The target alone is required to be finite and the subgroup need not be finitely generated.",
+      "nonvacuity": "The rational elementary unipotent groups are divisible additive groups with trivial finite images and generate the full group.",
+      "quantifiers": "Every homomorphism from the subgroup to every finite group is tested on every element.",
+      "scope_and_credit": "This is exactly the finite quotient clause in the second line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A proper dense subgroup admitting a nontrivial finite image cannot contradict the implication.",
+      "clause": "equality",
+      "conclusion": "Equality to the top subgroup is precisely equality to the full rational special linear group.",
+      "definitions": "The top element of the subgroup lattice contains every ambient matrix.",
+      "dependencies": "The implication uses the two local predicates on the same subgroup.",
+      "hypotheses": "Both density and the absence of finite images precede the conclusion.",
+      "nonvacuity": "The full group satisfies both premises by density in itself and generation by elementary matrices.",
+      "quantifiers": "The requested equality is universal over the subgroups meeting both conditions.",
+      "scope_and_credit": "This preserves the question by McKay and Serre without narrowing it to the simple subgroup case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "746a66bc4997894aca4e6e8b2cf10f281e2d05260609f74ab662001193e9deb5",
+  "repository": "lean4human/L4H-20261217-163549-4054-ZariskiDenseNoFiniteQuotients",
+  "reviewer_operation": "site-review-njHWOmUtXvkAz9wCCVXSL0Lp8e-09Jg6OwrvoDqTdpQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The only statement asks whether the rational matrix subgroup must equal the ambient group. Both premises are explicit, and the four clauses include the domain, the density test, the finite image test and the conclusion with no extra finite generation requirement.",
+  "source_digest": "9f5a45320dcab8ba567f8d6c5da112c7ce22c6072f2fafb43cdfe1f368fbb314",
+  "target_id": "proposition"
+}
